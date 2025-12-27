@@ -1,0 +1,25 @@
+# 環境変数設定ファイル
+# このファイルを .env にリネームして使用してください
+
+# Anthropic API Key (Claude)
+# 取得先: https://console.anthropic.com/
+ANTHROPIC_API_KEY=your_anthropic_api_key_here
+
+# Gemini API Key
+# 取得先: https://ai.google.dev/
+GEMINI_API_KEY=your_gemini_api_key_here
+
+# Model Configuration（オプション、変更不要）
+CLAUDE_MODEL=claude-sonnet-4-5-20250929
+GEMINI_MODEL=gemini-2.5-flash-image
+
+# 使用方法:
+# 1. このファイルを .env にリネーム
+#    Mac/Linux: mv env_template.txt .env
+#    Windows: ren env_template.txt .env
+#
+# 2. your_anthropic_api_key_here と your_gemini_api_key_here を
+#    実際のAPIキーに置き換える
+#
+# 3. ファイルを保存
+
